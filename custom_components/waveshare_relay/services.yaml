@@ -1,0 +1,6 @@
+turn_all_on:
+  name: Accendi tutti
+  description: Accende tutti i relè del dispositivo
+turn_all_off:
+  name: Spegni tutti
+  description: Spegne tutti i relè del dispositivo

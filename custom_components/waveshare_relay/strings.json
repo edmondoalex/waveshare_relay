@@ -1,0 +1,21 @@
+{
+  "title": "Waveshare RTU-over-TCP Relay",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Configura Waveshare Relay",
+        "data": {
+          "name": "Nome",
+          "host": "Indirizzo IP",
+          "port": "Porta",
+          "unit_id": "Unit ID Modbus",
+          "protocol": "Protocollo (RTU/TCP)",
+          "relay_count": "Numero relay",
+          "input_count": "Numero ingressi",
+          "scan_interval": "Intervallo scansione (s)",
+          "timeout": "Timeout (s)"
+        }
+      }
+    }
+  }
+}
