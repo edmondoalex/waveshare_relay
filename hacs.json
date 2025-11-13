@@ -1,0 +1,8 @@
+{
+  "name": "Lares 4.0 Multi Centrale",
+  "content_in_root": false,
+  "domain": ["ksenia_lares"],
+  "country": "IT",
+  "homeassistant": "2023.0.0",
+  "render_readme": true
+}
